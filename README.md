@@ -1,11 +1,16 @@
-# Fernando Fonteles
+# Fernando Rocha Fonteles Filho
 
-Senior Full Stack Software Engineer · Fortaleza, Brazil · Remote
+Senior Full Stack Software Engineer · Fortaleza, CE, Brazil (UTC-3) · Remote, contractor or full-time · English C1
 
-I build distributed systems with **Java/Spring Boot** and **TypeScript (Angular, React)**:
-microservices with REST APIs, Redis, PostgreSQL, Kafka and Kubernetes, in the banking
-and government sectors. I work with AI-augmented development (Claude Code, Cursor, MCP,
-spec-driven development), always with human review, automated tests and guardrails.
+[Portfolio](https://fernandorffdev.com) · [CV (PDF)](https://fernandorffdev.com/cv/fernando-fonteles-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/fernandorff/) · [fernandorffdev@gmail.com](mailto:fernandorffdev@gmail.com)
+
+6 years in technology, including 5 in software development for financial institutions, government agencies and retailers.
+
+## At work
+
+- **Now:** develop features with Java 21, Spring Boot and Angular on a government agency's platform, and contribute to the shared back-end library that the microservices build on.
+- **Before:** helped develop and maintain 40 microservices and micro frontends, with Java on the back end and React on the front end, on a banking platform used by thousands of branches and millions of customers.
+- **AI-assisted engineering:** Claude Code, ChatGPT Codex and Gemini Antigravity daily, with spec-driven development. One agent implements a change and another reviews it, with every suggestion checked against the code and tests.
 
 My work code is private. The projects below are personal.
 
@@ -23,14 +28,14 @@ My work code is private. The projects below are personal.
 ## Real-time and games
 
 - **[Warlock Wars](https://github.com/Warlock-Domain/warlock)**: multiplayer wizard arena
-  in the browser, built with a small team. Authoritative server on Cloudflare Workers + Durable
+  in the browser, developed with a small team. Authoritative server on Cloudflare Workers + Durable
   Objects (60 steps/s, WebSocket), shared game logic with client-side prediction, Three.js,
   Vitest, Playwright. CI on every PR, a live copy of the game per PR, auto-deploy on merge.
   Play: https://warlock.fernandorffdev.com
 - **[Dungeon Tactics](https://github.com/Dungeon-Tactics-Domain/dungeon-tactics)**: turn-based
   tactics game for the browser in the spirit of Final Fantasy Tactics, with dungeon descents.
   Deterministic rules engine separate from the client, painted 3D maps with Three.js,
-  1,000+ Vitest tests. Also being [ported to Godot 4](https://github.com/fernandorff/dungeon-tactics-godot).
+  1,000+ Vitest tests.
   Play: https://dungeon-tactics.fernandorffdev.com
 - **[Sinuquinha do Pix](https://github.com/fernandorff/sinuca)**: online 3D pool with
   friends, no sign-up. Deterministic physics so every browser reaches the same result,
@@ -41,7 +46,3 @@ My work code is private. The projects below are personal.
 
 - **[midi-studio-player](https://github.com/fernandorff/midi-studio-player)**: web components for a
   MIDI music player with per-channel stems, A/B versions, piano roll and mixer. Lit, TypeScript, Web Audio.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/fernandorff/) · [Portfolio](https://fernandorffdev.com) · [CV (PDF)](https://fernandorffdev.com/cv/fernando-fonteles-cv-en.pdf)
