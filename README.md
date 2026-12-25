@@ -1,6 +1,6 @@
 # Fernando Rocha Fonteles Filho
 
-Senior Full Stack Software Engineer · Fortaleza, CE, Brazil (UTC-3) · Remote, contractor or full-time · English C1
+Senior Full Stack Software Engineer · Fortaleza, CE, Brazil (UTC-3) · Remote, contract or full-time · English C1
 
 [Portfolio](https://fernandorffdev.com) · [CV (PDF)](https://fernandorffdev.com/cv/fernando-fonteles-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/fernandorff/) · [fernandorffdev@gmail.com](mailto:fernandorffdev@gmail.com)
 
